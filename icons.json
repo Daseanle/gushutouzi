@@ -1,0 +1,20 @@
+{
+  "keywords": [
+    {
+      "name": "公主",
+      "url": "https://example.com/icons/princess.jpg"
+    },
+    {
+      "name": "城堡",
+      "url": "https://example.com/icons/castle.jpg"
+    },
+    {
+      "name": "恶龙",
+      "url": "https://example.com/icons/dragon.jpg"
+    },
+    {
+      "name": "魔法棒",
+      "url": "https://example.com/icons/magic_wand.jpg"
+    }
+  ]
+}
